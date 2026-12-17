@@ -15,9 +15,21 @@ Anota tus trabajos, mira cuánto ganaste y quién te debe.</p>
 
 ---
 
-## Descargar
+<p align="center">
+  <a href="https://github.com/WopCode/TurnoApp/releases/latest/download/app-release.apk">
+    <img src="https://img.shields.io/badge/⬇%20Descargar%20Turno-APK%20para%20Android-2e6b3f?style=for-the-badge" alt="Descargar Turno para Android">
+  </a>
+</p>
 
-**La primera versión se publica muy pronto** en [Releases](https://github.com/WopCode/TurnoApp/releases).
+## Así se ve
+
+<p align="center">
+  <img src="imagenes/inicio.png" width="250" alt="Inicio: resumen del día y cobros de la semana">
+  <img src="imagenes/trabajos.png" width="250" alt="Lista de trabajos cobrados y pendientes">
+  <img src="imagenes/graficos.png" width="250" alt="Ganancias de la semana">
+</p>
+
+<p align="center"><sub>Capturas con datos inventados.</sub></p>
 
 ## Qué puedes hacer
 
@@ -31,14 +43,10 @@ Anota tus trabajos, mira cuánto ganaste y quién te debe.</p>
 | 🔒 **Proteger el acceso** | Con tu huella o el bloqueo del teléfono. |
 | 🏠 **Mirar de un vistazo** | Widget con lo de hoy y lo que te deben. |
 
-<p align="center">
-  <img src="imagenes/acceso.png" width="260" alt="Pantalla de acceso de Turno">
-</p>
-
 ## Instalar
 
-1. Desde tu teléfono Android, abre [Releases](https://github.com/WopCode/TurnoApp/releases).
-2. Descarga `app-release.apk` y ábrelo.
+1. Desde tu teléfono Android, pulsa **Descargar Turno** (arriba).
+2. Abre el archivo `app-release.apk`.
 3. Si el teléfono lo pide, permite instalar apps desde tu navegador.
 4. Entra con Google o con tu correo.
 
@@ -64,7 +72,8 @@ La app te avisa cuando hay una versión nueva. Descárgala e instálala encima d
 - ¿Algo falla o tienes una idea? [Cuéntalo aquí](https://github.com/WopCode/TurnoApp/issues/new/choose). Es público: no publiques correos, teléfonos ni datos de clientes.
 - [Política de privacidad](https://turno-app-934f4.web.app/privacidad)
 - [Cómo eliminar tu cuenta y tus datos](https://turno-app-934f4.web.app/privacidad#eliminar)
+- [Cambios de cada versión](CHANGELOG.md)
 
 ---
 
-<p align="center">Hecha por <a href="https://github.com/WopCode">WopCode</a></p>
+<p align="center">Hecha por <a href="https://github.com/WopCode">WopCode</a> · <a href="LICENSE">Todos los derechos reservados</a></p>
