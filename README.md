@@ -21,7 +21,7 @@ Anota tus trabajos, mira cuánto ganaste y quién te debe.</p>
 
 ## Qué puedes hacer
 
-| | |
+| Función | Qué hace |
 |---|---|
 | 📝 **Registrar trabajos** | Nombre, tipo, fechas, monto y, si quieres, horas, gastos y detalle. |
 | 💵 **Controlar cobros** | Ve cada semana lo cobrado y lo que todavía te deben. |
