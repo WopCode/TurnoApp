@@ -1,0 +1,19 @@
+name: Reportar un error
+description: Algo no funciona como esperabas
+title: "Error: "
+body:
+  - type: markdown
+    attributes:
+      value: "**Esto es público.** No escribas ni muestres correos, teléfonos, contraseñas o datos de clientes."
+  - type: textarea
+    attributes:
+      label: Qué estabas haciendo y qué pasó
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versión de la app
+      description: Aparece al final de Perfil.
+  - type: input
+    attributes:
+      label: Teléfono y versión de Android
